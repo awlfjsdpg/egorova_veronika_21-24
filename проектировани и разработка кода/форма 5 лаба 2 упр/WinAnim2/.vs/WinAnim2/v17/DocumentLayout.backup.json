@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A0CDEC3-1BFC-4C41-AD08-E8BCA1322D6F}|WinAnim2\\WinAnim2.csproj|c:\\users\\user.s_silver_275\\desktop\\\u043A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\winanim2\\winanim2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A0CDEC3-1BFC-4C41-AD08-E8BCA1322D6F}|WinAnim2\\WinAnim2.csproj|solutionrelative:winanim2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A0CDEC3-1BFC-4C41-AD08-E8BCA1322D6F}|WinAnim2\\WinAnim2.csproj|C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\winanim2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A0CDEC3-1BFC-4C41-AD08-E8BCA1322D6F}|WinAnim2\\WinAnim2.csproj|solutionrelative:winanim2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A0CDEC3-1BFC-4C41-AD08-E8BCA1322D6F}|WinAnim2\\WinAnim2.csproj|C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\winanim2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A0CDEC3-1BFC-4C41-AD08-E8BCA1322D6F}|WinAnim2\\WinAnim2.csproj|solutionrelative:winanim2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A0CDEC3-1BFC-4C41-AD08-E8BCA1322D6F}|WinAnim2\\WinAnim2.csproj|C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\winanim2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A0CDEC3-1BFC-4C41-AD08-E8BCA1322D6F}|WinAnim2\\WinAnim2.csproj|solutionrelative:winanim2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A0CDEC3-1BFC-4C41-AD08-E8BCA1322D6F}|WinAnim2\\WinAnim2.csproj|C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\winanim2\\winapiclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A0CDEC3-1BFC-4C41-AD08-E8BCA1322D6F}|WinAnim2\\WinAnim2.csproj|solutionrelative:winanim2\\winapiclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\WinAnim2\\Program.cs",
+              "RelativeDocumentMoniker": "WinAnim2\\Program.cs",
+              "ToolTip": "C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\WinAnim2\\Program.cs",
+              "RelativeToolTip": "WinAnim2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T08:51:23.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\WinAnim2\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "WinAnim2\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\WinAnim2\\Form1.Designer.cs",
+              "RelativeToolTip": "WinAnim2\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T08:48:42.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\WinAnim2\\Form1.cs",
+              "RelativeDocumentMoniker": "WinAnim2\\Form1.cs",
+              "ToolTip": "C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\WinAnim2\\Form1.cs",
+              "RelativeToolTip": "WinAnim2\\Form1.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwCoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T08:46:29.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WinAPIClass.cs",
+              "DocumentMoniker": "C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\WinAnim2\\WinAPIClass.cs",
+              "RelativeDocumentMoniker": "WinAnim2\\WinAPIClass.cs",
+              "ToolTip": "C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\WinAnim2\\WinAPIClass.cs",
+              "RelativeToolTip": "WinAnim2\\WinAPIClass.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T08:44:46.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\WinAnim2\\Form1.cs",
+              "RelativeDocumentMoniker": "WinAnim2\\Form1.cs",
+              "ToolTip": "C:\\Users\\User.S_SILVER_275\\Desktop\\\u041A\u0430\u043B\u044C\u043A\u0443\u043B\u044F\u0442\u043E\u0440\\\u0444\u043E\u0440\u043C\u0430 5 \u043B\u0430\u0431\u0430 2 \u0443\u043F\u0440\\WinAnim2\\WinAnim2\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinAnim2\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T08:40:00.225Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

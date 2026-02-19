@@ -1,0 +1,11 @@
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба 4 упр\MdiApplication\MdiApplication\bin\Debug\MdiApplication.exe.config
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба 4 упр\MdiApplication\MdiApplication\bin\Debug\MdiApplication.exe
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба 4 упр\MdiApplication\MdiApplication\bin\Debug\MdiApplication.pdb
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба 4 упр\MdiApplication\MdiApplication\obj\Debug\MdiApplication.csproj.AssemblyReference.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба 4 упр\MdiApplication\MdiApplication\obj\Debug\MdiApplication.ChildForm.resources
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба 4 упр\MdiApplication\MdiApplication\obj\Debug\MdiApplication.ParentForm.resources
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба 4 упр\MdiApplication\MdiApplication\obj\Debug\MdiApplication.Properties.Resources.resources
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба 4 упр\MdiApplication\MdiApplication\obj\Debug\MdiApplication.csproj.GenerateResource.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба 4 упр\MdiApplication\MdiApplication\obj\Debug\MdiApplication.csproj.CoreCompileInputs.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба 4 упр\MdiApplication\MdiApplication\obj\Debug\MdiApplication.exe
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба 4 упр\MdiApplication\MdiApplication\obj\Debug\MdiApplication.pdb

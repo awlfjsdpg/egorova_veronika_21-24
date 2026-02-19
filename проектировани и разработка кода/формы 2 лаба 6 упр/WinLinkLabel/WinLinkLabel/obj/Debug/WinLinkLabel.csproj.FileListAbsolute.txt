@@ -1,0 +1,11 @@
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 6 упр\WinLinkLabel\WinLinkLabel\obj\Debug\WinLinkLabel.csproj.AssemblyReference.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 6 упр\WinLinkLabel\WinLinkLabel\obj\Debug\WinLinkLabel.Form1.resources
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 6 упр\WinLinkLabel\WinLinkLabel\obj\Debug\WinLinkLabel.Form2.resources
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 6 упр\WinLinkLabel\WinLinkLabel\obj\Debug\WinLinkLabel.Properties.Resources.resources
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 6 упр\WinLinkLabel\WinLinkLabel\obj\Debug\WinLinkLabel.csproj.GenerateResource.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 6 упр\WinLinkLabel\WinLinkLabel\obj\Debug\WinLinkLabel.csproj.CoreCompileInputs.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 6 упр\WinLinkLabel\WinLinkLabel\bin\Debug\WinLinkLabel.exe.config
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 6 упр\WinLinkLabel\WinLinkLabel\bin\Debug\WinLinkLabel.exe
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 6 упр\WinLinkLabel\WinLinkLabel\bin\Debug\WinLinkLabel.pdb
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 6 упр\WinLinkLabel\WinLinkLabel\obj\Debug\WinLinkLabel.exe
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 6 упр\WinLinkLabel\WinLinkLabel\obj\Debug\WinLinkLabel.pdb

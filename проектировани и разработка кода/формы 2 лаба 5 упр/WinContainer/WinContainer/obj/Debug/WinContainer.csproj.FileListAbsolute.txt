@@ -1,0 +1,10 @@
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 5 упр\WinContainer\WinContainer\bin\Debug\WinContainer.exe.config
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 5 упр\WinContainer\WinContainer\bin\Debug\WinContainer.exe
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 5 упр\WinContainer\WinContainer\bin\Debug\WinContainer.pdb
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 5 упр\WinContainer\WinContainer\obj\Debug\WinContainer.csproj.AssemblyReference.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 5 упр\WinContainer\WinContainer\obj\Debug\WinContainer.Form1.resources
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 5 упр\WinContainer\WinContainer\obj\Debug\WinContainer.Properties.Resources.resources
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 5 упр\WinContainer\WinContainer\obj\Debug\WinContainer.csproj.GenerateResource.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 5 упр\WinContainer\WinContainer\obj\Debug\WinContainer.csproj.CoreCompileInputs.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 5 упр\WinContainer\WinContainer\obj\Debug\WinContainer.exe
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 5 упр\WinContainer\WinContainer\obj\Debug\WinContainer.pdb

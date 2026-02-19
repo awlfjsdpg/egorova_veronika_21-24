@@ -1,0 +1,11 @@
+C:\Users\User.S_SILVER_275\Desktop\Калькулятор\форма 5 лаба 2 упр\WinAnim2\WinAnim2\obj\Debug\WinAnim2.csproj.AssemblyReference.cache
+C:\Users\User.S_SILVER_275\Desktop\Калькулятор\форма 5 лаба 2 упр\WinAnim2\WinAnim2\obj\Debug\WinAnim2.Form1.resources
+C:\Users\User.S_SILVER_275\Desktop\Калькулятор\форма 5 лаба 2 упр\WinAnim2\WinAnim2\obj\Debug\WinAnim2.Properties.Resources.resources
+C:\Users\User.S_SILVER_275\Desktop\Калькулятор\форма 5 лаба 2 упр\WinAnim2\WinAnim2\obj\Debug\WinAnim2.csproj.GenerateResource.cache
+C:\Users\User.S_SILVER_275\Desktop\Калькулятор\форма 5 лаба 2 упр\WinAnim2\WinAnim2\obj\Debug\WinAnim2.csproj.CoreCompileInputs.cache
+C:\Users\User.S_SILVER_275\Desktop\Калькулятор\форма 5 лаба 2 упр\WinAnim2\WinAnim2\bin\Debug\WinAnim2.exe.config
+C:\Users\User.S_SILVER_275\Desktop\Калькулятор\форма 5 лаба 2 упр\WinAnim2\WinAnim2\bin\Debug\WinAnim2.exe
+C:\Users\User.S_SILVER_275\Desktop\Калькулятор\форма 5 лаба 2 упр\WinAnim2\WinAnim2\bin\Debug\WinAnim2.pdb
+C:\Users\User.S_SILVER_275\Desktop\Калькулятор\форма 5 лаба 2 упр\WinAnim2\WinAnim2\obj\Debug\WinAnim2.exe
+C:\Users\User.S_SILVER_275\Desktop\Калькулятор\форма 5 лаба 2 упр\WinAnim2\WinAnim2\obj\Debug\WinAnim2.pdb
+C:\Users\User.S_SILVER_275\Desktop\Калькулятор\форма 5 лаба 2 упр\WinAnim2\WinAnim2\obj\Debug\WinAnim2.exe.config

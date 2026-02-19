@@ -1,0 +1,10 @@
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 8 упр\RegistrationForm\RegistrationForm\bin\Debug\RegistrationForm.exe.config
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 8 упр\RegistrationForm\RegistrationForm\bin\Debug\RegistrationForm.exe
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 8 упр\RegistrationForm\RegistrationForm\bin\Debug\RegistrationForm.pdb
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 8 упр\RegistrationForm\RegistrationForm\obj\Debug\RegistrationForm.csproj.AssemblyReference.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 8 упр\RegistrationForm\RegistrationForm\obj\Debug\RegistrationForm.Form1.resources
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 8 упр\RegistrationForm\RegistrationForm\obj\Debug\RegistrationForm.Properties.Resources.resources
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 8 упр\RegistrationForm\RegistrationForm\obj\Debug\RegistrationForm.csproj.GenerateResource.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 8 упр\RegistrationForm\RegistrationForm\obj\Debug\RegistrationForm.csproj.CoreCompileInputs.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 8 упр\RegistrationForm\RegistrationForm\obj\Debug\RegistrationForm.exe
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 8 упр\RegistrationForm\RegistrationForm\obj\Debug\RegistrationForm.pdb

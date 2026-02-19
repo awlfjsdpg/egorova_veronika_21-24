@@ -1,0 +1,10 @@
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 1 лаба\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb

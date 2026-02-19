@@ -1,0 +1,10 @@
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 1 упр\TestList\TestList\bin\Debug\TestList.exe.config
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 1 упр\TestList\TestList\bin\Debug\TestList.exe
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 1 упр\TestList\TestList\bin\Debug\TestList.pdb
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 1 упр\TestList\TestList\obj\Debug\TestList.csproj.AssemblyReference.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 1 упр\TestList\TestList\obj\Debug\TestList.Form1.resources
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 1 упр\TestList\TestList\obj\Debug\TestList.Properties.Resources.resources
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 1 упр\TestList\TestList\obj\Debug\TestList.csproj.GenerateResource.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 1 упр\TestList\TestList\obj\Debug\TestList.csproj.CoreCompileInputs.cache
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 1 упр\TestList\TestList\obj\Debug\TestList.exe
+C:\Users\awlbr_ui4ix37\Desktop\лабы\формы 2 лаба 1 упр\TestList\TestList\obj\Debug\TestList.pdb
